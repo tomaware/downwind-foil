@@ -1,6 +1,6 @@
 # Downwind wing foil — prévision
 
-Mise à jour : vendredi 4 décembre 2026 à 22:11 · niveau **intermédiaire** (vent idéal 16-25 nd)
+Mise à jour : vendredi 4 décembre 2026 à 23:12 · niveau **intermédiaire** (vent idéal 16-25 nd)
 
 ## Meilleurs créneaux (4 jours)
 
@@ -12,7 +12,7 @@ Vent en nœuds (rafales), d'où il vient · houle = mer qui avance avec le vent 
 
 ### Frontignan ↔ Palavas (17 km)
 
-Bouée 03404 : 0,2 m mesurés à 21 h (modèles ×0.77 sur les premières heures).
+Bouée 03404 : 0,2 m mesurés à 22:30 (modèles ×0.86 sur les premières heures).
 
 | Heure | Vent | Côte | Sens | Houle | Note |
 |---|---|---|---|---|---|
@@ -33,18 +33,18 @@ _Par SO de Frontignan vers Palavas, par NE / ENE dans l'autre sens. Plages sauva
 
 ### Palavas ↔ La Grande-Motte (10 km)
 
-Bouée 03001 : 0,1 m mesurés à 21 h (modèles ×0.60 sur les premières heures).
+Bouée 03001 : 0,2 m mesurés à 22:30 (modèles ×0.90 sur les premières heures).
 
 | Heure | Vent | Côte | Sens | Houle | Note |
 |---|---|---|---|---|---|
 | sam. 5 10 h | 6 (10) N | ⚠ de terre | → Palavas | 0,0 m · 2 s · ~6 m | ⚪ 0,0 |
 | 13 h | 3 (7) NNE | ⚠ side-off | → Palavas | 0,0 m ·  | ⚪ 0,0 |
 | 16 h | 2 (4) SE | de mer | → Palavas | 0,0 m · 5 s · ~38 m | ⚪ 0,0 |
-| dim. 6 10 h | 9 (15) N | ⚠ de terre | → Palavas | 0,3 m · 3 s · ~11 m | ⚪ 0,0 |
+| dim. 6 10 h | 9 (14) N | ⚠ de terre | → Palavas | 0,3 m · 3 s · ~11 m | ⚪ 0,0 |
 | 13 h | 7 (12) NNE | ⚠ de terre | → Palavas | 0,2 m · 2 s · ~9 m | ⚪ 0,0 |
 | 16 h | 6 (10) NNE | ⚠ side-off | → Palavas | 0,1 m · 2 s · ~7 m | ⚪ 0,0 |
 | lun. 7 10 h | 7 (11) N | ⚠ de terre | → Palavas | 0,2 m · 2 s · ~7 m | ⚪ 0,0 |
-| 13 h | 8 (15) NNE | ⚠ de terre | → Palavas | 0,2 m · 2 s · ~7 m | ⚪ 0,0 |
+| 13 h | 8 (13) NNE | ⚠ de terre | → Palavas | 0,2 m · 2 s · ~7 m | ⚪ 0,0 |
 | 16 h | 8 (14) NNE | ⚠ de terre | → Palavas | 0,2 m · 2 s · ~7 m | ⚪ 0,0 |
 | mar. 8 10 h | 3 (8) NNO | ⚠ de terre | → La Grande-Motte (Grand Travers) | 0,0 m ·  | ⚪ 0,0 |
 | 13 h | 1 (5) OSO | side-shore | → La Grande-Motte (Grand Travers) | 0,0 m · 2 s · ~7 m | ⚪ 0,0 |
@@ -54,20 +54,20 @@ _Par SO de Palavas vers la Grande-Motte, par E / ENE dans l'autre sens. Digues d
 
 ### Plage Sud → La Grande-Motte (6 km)
 
-Bouée 03001 : 0,1 m mesurés à 21 h (modèles ×0.60 sur les premières heures).
+Bouée 03001 : 0,2 m mesurés à 22:30 (modèles ×0.90 sur les premières heures).
 
 | Heure | Vent | Côte | Sens | Houle | Note |
 |---|---|---|---|---|---|
 | sam. 5 10 h | 7 (11) N | ⚠ de terre | → Plage Sud (Port Camargue) | 0,0 m · 2 s · ~6 m | ⚪ 0,0 |
 | 13 h | 5 (9) N | ⚠ de terre | → Plage Sud (Port Camargue) | 0,0 m · 2 s · ~4 m | ⚪ 0,0 |
 | 16 h | 3 (5) ONO | side-shore | → Plage Sud (Port Camargue) | 0,0 m ·  | ⚪ 0,0 |
-| dim. 6 10 h | 10 (16) N | ⚠ de terre | → Plage Sud (Port Camargue) | 0,4 m · 3 s · ~12 m | ⚪ 0,0 |
+| dim. 6 10 h | 9 (15) N | ⚠ de terre | → Plage Sud (Port Camargue) | 0,4 m · 3 s · ~12 m | ⚪ 0,0 |
 | 13 h | 9 (14) NNE | ⚠ de terre | → Plage Sud (Port Camargue) | 0,3 m · 3 s · ~11 m | ⚪ 0,0 |
-| 16 h | 10 (15) NNE | ⚠ de terre | → Plage Sud (Port Camargue) | 0,2 m · 2 s · ~9 m | ⚪ 0,0 |
+| 16 h | 9 (14) NNE | ⚠ de terre | → Plage Sud (Port Camargue) | 0,2 m · 2 s · ~9 m | ⚪ 0,0 |
 | lun. 7 10 h | 9 (14) N | ⚠ de terre | → Plage Sud (Port Camargue) | 0,2 m · 2 s · ~8 m | ⚪ 0,0 |
-| 13 h | 10 (17) NNE | ⚠ de terre | → Plage Sud (Port Camargue) | 0,2 m · 2 s · ~8 m | ⚪ 0,0 |
-| 16 h | 9 (15) NNE | ⚠ de terre | → Plage Sud (Port Camargue) | 0,2 m · 2 s · ~7 m | ⚪ 0,0 |
-| mar. 8 10 h | 5 (13) N | ⚠ de terre | → Plage Sud (Port Camargue) | 0,2 m · 2 s · ~7 m | ⚪ 0,0 |
+| 13 h | 9 (15) NNE | ⚠ de terre | → Plage Sud (Port Camargue) | 0,2 m · 2 s · ~8 m | ⚪ 0,0 |
+| 16 h | 8 (15) NNE | ⚠ de terre | → Plage Sud (Port Camargue) | 0,2 m · 2 s · ~7 m | ⚪ 0,0 |
+| mar. 8 10 h | 5 (12) N | ⚠ de terre | → Plage Sud (Port Camargue) | 0,2 m · 2 s · ~7 m | ⚪ 0,0 |
 | 13 h | 3 (10) NNO | ⚠ de terre | → Plage Sud (Port Camargue) | 0,0 m · 2 s · ~5 m | ⚪ 0,0 |
 | 16 h | 2 (9) ONO | side-shore | → Plage Sud (Port Camargue) | 0,1 m · 2 s · ~8 m | ⚪ 0,0 |
 
