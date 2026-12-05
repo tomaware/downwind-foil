@@ -1,6 +1,6 @@
 # Downwind wing foil — prévision
 
-Mise à jour : samedi 5 décembre 2026 à 22:07 · niveau **intermédiaire** (vent idéal 16-25 nd)
+Mise à jour : samedi 5 décembre 2026 à 23:05 · niveau **intermédiaire** (vent idéal 16-25 nd)
 
 ## Meilleurs créneaux (4 jours)
 
@@ -24,7 +24,7 @@ Bouée 03404 : 0,3 m mesurés à 21:30 (modèles ×0.87 sur les premières heure
 | 16 h | 4 (6) NNE | ⚠ side-off | → Frontignan plage | 0,1 m · 2 s · ~6 m | ⚪ 0,0 |
 | mar. 8 10 h | 4 (5) ONO | ⚠ de terre | → Palavas | 0,0 m ·  | ⚪ 0,0 |
 | 13 h | 2 (6) ONO | ⚠ de terre | → Palavas | 0,0 m · 3 s · ~9 m | ⚪ 0,0 |
-| 16 h | 4 (7) ONO | ⚠ de terre | → Palavas | 0,0 m · 2 s · ~8 m | ⚪ 0,0 |
+| 16 h | 4 (6) ONO | ⚠ de terre | → Palavas | 0,0 m · 2 s · ~8 m | ⚪ 0,0 |
 | mer. 9 10 h | 12 (19) NO | ⚠ de terre | → Palavas | 0,1 m · 4 s · ~20 m | ⚪ 0,0 |
 | 13 h | 14 (24) ONO | ⚠ de terre | → Palavas | 0,4 m · 6 s · ~53 m | ⚪ 0,0 |
 | 16 h | 13 (25) ONO | ⚠ de terre | → Palavas | 0,5 m · 6 s · ~50 m | ⚪ 0,0 |
@@ -37,16 +37,16 @@ Bouée 03001 : 0,3 m mesurés à 21:30 (modèles ×0.68 sur les premières heure
 
 | Heure | Vent | Côte | Sens | Houle | Note |
 |---|---|---|---|---|---|
-| dim. 6 10 h | 10 (16) N | ⚠ de terre | → Palavas | 0,3 m · 3 s · ~11 m | ⚪ 0,0 |
-| 13 h | 8 (13) NNE | ⚠ de terre | → Palavas | 0,2 m · 2 s · ~9 m | ⚪ 0,0 |
+| dim. 6 10 h | 10 (15) N | ⚠ de terre | → Palavas | 0,3 m · 3 s · ~11 m | ⚪ 0,0 |
+| 13 h | 8 (14) NNE | ⚠ de terre | → Palavas | 0,2 m · 2 s · ~9 m | ⚪ 0,0 |
 | 16 h | 6 (9) NE | ⚠ side-off | → Palavas | 0,2 m · 2 s · ~8 m | ⚪ 0,0 |
-| lun. 7 10 h | 8 (12) N | ⚠ de terre | → Palavas | 0,1 m · 2 s · ~5 m | ⚪ 0,0 |
+| lun. 7 10 h | 7 (11) N | ⚠ de terre | → Palavas | 0,1 m · 2 s · ~5 m | ⚪ 0,0 |
 | 13 h | 7 (11) N | ⚠ de terre | → Palavas | 0,2 m · 2 s · ~5 m | ⚪ 0,0 |
-| 16 h | 6 (10) N | ⚠ de terre | → Palavas | 0,2 m · 2 s · ~7 m | ⚪ 0,0 |
-| mar. 8 10 h | 4 (6) NO | ⚠ de terre | → La Grande-Motte (Grand Travers) | 0,0 m ·  | ⚪ 0,0 |
+| 16 h | 6 (9) N | ⚠ de terre | → Palavas | 0,2 m · 2 s · ~7 m | ⚪ 0,0 |
+| mar. 8 10 h | 3 (5) NO | ⚠ de terre | → La Grande-Motte (Grand Travers) | 0,0 m ·  | ⚪ 0,0 |
 | 13 h | 2 (6) ONO | ⚠ de terre | → La Grande-Motte (Grand Travers) | 0,0 m · 2 s · ~9 m | ⚪ 0,0 |
 | 16 h | 2 (5) ONO | ⚠ side-off | → La Grande-Motte (Grand Travers) | 0,0 m · 2 s · ~9 m | ⚪ 0,0 |
-| mer. 9 10 h | 6 (8) NO | ⚠ de terre | → La Grande-Motte (Grand Travers) | 0,6 m · 4 s · ~21 m | ⚪ 0,0 |
+| mer. 9 10 h | 5 (8) NO | ⚠ de terre | → La Grande-Motte (Grand Travers) | 0,6 m · 4 s · ~21 m | ⚪ 0,0 |
 | 13 h | 5 (9) ONO | ⚠ side-off | → La Grande-Motte (Grand Travers) | 0,7 m · 5 s · ~32 m | ⚪ 0,0 |
 | 16 h | 5 (9) ONO | ⚠ de terre | → La Grande-Motte (Grand Travers) | 0,9 m · 4 s · ~29 m | ⚪ 0,0 |
 
@@ -58,16 +58,16 @@ Bouée 03001 : 0,3 m mesurés à 21:30 (modèles ×0.68 sur les premières heure
 
 | Heure | Vent | Côte | Sens | Houle | Note |
 |---|---|---|---|---|---|
-| dim. 6 10 h | 10 (16) N | ⚠ de terre | → Plage Sud (Port Camargue) | 0,4 m · 3 s · ~12 m | ⚪ 0,0 |
-| 13 h | 9 (15) NNE | ⚠ de terre | → Plage Sud (Port Camargue) | 0,3 m · 3 s · ~10 m | ⚪ 0,0 |
+| dim. 6 10 h | 9 (15) N | ⚠ de terre | → Plage Sud (Port Camargue) | 0,4 m · 3 s · ~12 m | ⚪ 0,0 |
+| 13 h | 10 (15) NNE | ⚠ de terre | → Plage Sud (Port Camargue) | 0,3 m · 3 s · ~10 m | ⚪ 0,0 |
 | 16 h | 8 (12) NNE | ⚠ de terre | → Plage Sud (Port Camargue) | 0,2 m · 2 s · ~9 m | ⚪ 0,0 |
-| lun. 7 10 h | 9 (14) N | ⚠ de terre | → Plage Sud (Port Camargue) | 0,2 m · 2 s · ~7 m | ⚪ 0,0 |
-| 13 h | 11 (16) N | ⚠ de terre | → Plage Sud (Port Camargue) | 0,2 m · 2 s · ~7 m | ⚪ 0,0 |
-| 16 h | 10 (15) N | ⚠ de terre | → Plage Sud (Port Camargue) | 0,3 m · 2 s · ~8 m | ⚪ 0,0 |
-| mar. 8 10 h | 6 (10) NNO | ⚠ de terre | → Plage Sud (Port Camargue) | 0,1 m · 2 s · ~8 m | ⚪ 0,0 |
+| lun. 7 10 h | 9 (13) N | ⚠ de terre | → Plage Sud (Port Camargue) | 0,2 m · 2 s · ~7 m | ⚪ 0,0 |
+| 13 h | 10 (16) N | ⚠ de terre | → Plage Sud (Port Camargue) | 0,2 m · 2 s · ~7 m | ⚪ 0,0 |
+| 16 h | 9 (14) N | ⚠ de terre | → Plage Sud (Port Camargue) | 0,3 m · 2 s · ~8 m | ⚪ 0,0 |
+| mar. 8 10 h | 5 (9) NNO | ⚠ de terre | → Plage Sud (Port Camargue) | 0,1 m · 2 s · ~8 m | ⚪ 0,0 |
 | 13 h | 4 (9) NNO | ⚠ side-off | → Plage Sud (Port Camargue) | 0,0 m · 2 s · ~6 m | ⚪ 0,0 |
 | 16 h | 3 (6) ONO | side-shore | → Plage Sud (Port Camargue) | 0,1 m · 3 s · ~12 m | ⚪ 0,0 |
-| mer. 9 10 h | 5 (7) NO | ⚠ side-off | → Plage Sud (Port Camargue) | 0,5 m · 4 s · ~24 m | ⚪ 0,0 |
+| mer. 9 10 h | 4 (7) NO | ⚠ side-off | → Plage Sud (Port Camargue) | 0,5 m · 4 s · ~24 m | ⚪ 0,0 |
 | 13 h | 6 (8) ONO | side-shore | → Plage Sud (Port Camargue) | 0,9 m · 5 s · ~37 m | ⚪ 0,0 |
 | 16 h | 7 (9) ONO | side-shore | → Plage Sud (Port Camargue) | 1,2 m · 5 s · ~35 m | ⚪ 0,0 |
 
